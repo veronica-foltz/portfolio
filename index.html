@@ -236,6 +236,105 @@
     .skill-category:last-child {
       margin-bottom: 0;
     }
+
+  /* PORTFOLIO HEADER */
+
+  .portfolio-header {
+    text-align: center;
+    padding: 65px 20px 45px;
+    border-bottom: 1px solid #e5e5e5;
+  }
+
+  .portfolio-header h1 {
+    font-size: 46px;
+    font-weight: 700;
+    margin: 0 0 18px;
+    letter-spacing: -1px;
+  }
+
+  .professional-title {
+    font-size: 18px;
+    font-weight: 600;
+    margin: 0 0 12px;
+  }
+
+  .education-line {
+    font-size: 15px;
+    color: #666;
+    margin: 0 0 16px;
+  }
+
+  .header-description {
+    font-size: 16px;
+    color: #444;
+    line-height: 1.6;
+    max-width: 650px;
+    margin: 0 auto 24px;
+  }
+
+  .header-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .header-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 12px 20px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    background: #fff;
+    color: #171717;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    transition: all 0.2s ease;
+  }
+
+  .header-button:hover {
+    background: #f3f3f3;
+    transform: translateY(-2px);
+  }
+
+  .primary-button {
+    background: #171717;
+    color: #fff;
+    border-color: #171717;
+  }
+
+  .primary-button:hover {
+    background: #333;
+    color: #fff;
+  }
+
+/* MOBILE RESPONSIVENESS */
+
+  @media (max-width: 600px) {
+    .portfolio-header {
+      padding: 40px 15px;
+    }
+
+    .portfolio-header h1 {
+      font-size: 34px;
+    }
+
+    .professional-title {
+      font-size: 16px;
+    }
+
+    .header-description {
+      font-size: 14px;
+    }
+
+    .header-button {
+      padding: 10px 15px;
+    }
+  }
+    
   </style>
 </head>
 
